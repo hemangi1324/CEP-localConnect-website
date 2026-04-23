@@ -1,0 +1,559 @@
+{
+  "version": "0.6",
+  "reqId": "0",
+  "status": "ok",
+  "sig": "90055481",
+  "table": {
+    "cols": [
+      {
+        "id": "A",
+        "label": "Timestamp",
+        "type": "datetime",
+        "pattern": "M/d/yyyy H:mm:ss"
+      },
+      {
+        "id": "B",
+        "label": "Email Address",
+        "type": "string"
+      },
+      {
+        "id": "C",
+        "label": "Enter Name /  तुमचे नाव लिहा",
+        "type": "string"
+      },
+      {
+        "id": "D",
+        "label": "Enter Age /  वय",
+        "type": "string"
+      },
+      {
+        "id": "E",
+        "label": "Field of Service (before retirement) /  सेवा क्षेत्र (निवृत्तीपूर्वी)",
+        "type": "string"
+      },
+      {
+        "id": "F",
+        "label": "If other then specify /  इतर असल्यास लिहा",
+        "type": "string"
+      },
+      {
+        "id": "G",
+        "label": "How did you feel during the first year after retirement ? /  निवृत्तीनंतरचे पहिले वर्ष तुम्हाला कसे वाटले?",
+        "type": "string"
+      },
+      {
+        "id": "H",
+        "label": "If other then specify /  इतर असल्यास लिहा",
+        "type": "string"
+      },
+      {
+        "id": "I",
+        "label": "What are the biggest challenges you faced after retirement ? /  निवृत्तीनंतर तुम्हाला आलेले सर्वात मोठे आव्हान कोणते?",
+        "type": "string"
+      },
+      {
+        "id": "J",
+        "label": "If other then specify /  इतर असल्यास लिहा",
+        "type": "string"
+      },
+      {
+        "id": "K",
+        "label": "Do you want to continue contributing using your skills ? / तुमच्या कौशल्यांचा वापर करून तुम्हाला योगदान देत राहायचे आहे का?\n",
+        "type": "string"
+      },
+      {
+        "id": "L",
+        "label": "In which way would you like to contribute ? /  तुम्हाला कोणत्या पद्धतीने योगदान द्यायचे आहे?",
+        "type": "string"
+      },
+      {
+        "id": "M",
+        "label": "If other then specify /  इतर असल्यास लिहा",
+        "type": "string"
+      },
+      {
+        "id": "N",
+        "label": "What features would you like in a portal for retired personnel ? /  निवृत्त कर्मचाऱ्यांसाठी असलेल्या पोर्टलमध्ये तुम्हाला कोणती वैशिष्ट्ये हवी आहेत?",
+        "type": "string"
+      },
+      {
+        "id": "O",
+        "label": "If other then specify /  इतर असल्यास लिहा",
+        "type": "string"
+      }
+    ],
+    "rows": [
+      {
+        "c": [
+          {
+            "v": "Date(2026,1,5,19,43,20)",
+            "f": "2/5/2026 19:43:21"
+          },
+          {
+            "v": "satishsatav9@gmail.com"
+          },
+          {
+            "v": "Satish satav"
+          },
+          {
+            "v": "46"
+          },
+          {
+            "v": "Private Sector / खाजगी क्षेत्र"
+          },
+          null,
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Lack of Social interaction / सामाजिक संवादाचा अभाव"
+          },
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम"
+          },
+          null,
+          {
+            "v": "Financial guidance /आर्थिक मार्गदर्शन"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,1,5,20,24,3)",
+            "f": "2/5/2026 20:24:04"
+          },
+          {
+            "v": "anantsatav@gmail.com"
+          },
+          {
+            "v": "Eknath Shivram Satav"
+          },
+          {
+            "v": "76"
+          },
+          {
+            "v": "Education / शिक्षण"
+          },
+          null,
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Technology usage difficulty / तंत्रज्ञान वापरण्यात अडचण"
+          },
+          null,
+          {
+            "v": "Maybe / कदाचित"
+          },
+          {
+            "v": "Mentoring young people/ Mentoring young people, Consulting / सल्लामसलत"
+          },
+          null,
+          {
+            "v": "Community Interaction / समुदाय संवाद"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,1,5,20,27,22)",
+            "f": "2/5/2026 20:27:22"
+          },
+          {
+            "v": "anantsatav@gmail.com"
+          },
+          {
+            "v": "Eknath Shivram Satav "
+          },
+          {
+            "v": "75"
+          },
+          {
+            "v": "Education / शिक्षण"
+          },
+          null,
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Technology usage difficulty / तंत्रज्ञान वापरण्यात अडचण"
+          },
+          null,
+          {
+            "v": "Maybe / कदाचित"
+          },
+          {
+            "v": "Mentoring young people/ Mentoring young people, Consulting / सल्लामसलत"
+          },
+          null,
+          {
+            "v": "Learning new skills / नवीन कौशल्ये शिकणे"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,1,12,19,35,1)",
+            "f": "2/12/2026 19:35:02"
+          },
+          {
+            "v": "karvevaishnavi16@gmail.com"
+          },
+          {
+            "v": "Pramod karve"
+          },
+          {
+            "v": "47"
+          },
+          {
+            "v": "Defence / सैन्य"
+          },
+          {
+            "v": "47"
+          },
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Lack of purpose / work /  उद्देशाचा / कामाचा अभाव"
+          },
+          null,
+          {
+            "v": "Maybe / कदाचित"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम"
+          },
+          null,
+          {
+            "v": "Job opportunities / नोकरीच्या संधी, Skill Sharing platform / स्किल शेअरिंग प्लॅटफॉर्म, Learning new skills / नवीन कौशल्ये शिकणे"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,22,12,37,52)",
+            "f": "3/22/2026 12:37:53"
+          },
+          {
+            "v": "sanjaythool045@gmail.com"
+          },
+          {
+            "v": "Sanjay A Thool"
+          },
+          {
+            "v": "51-60"
+          },
+          {
+            "v": "Government sector / सरकारी क्षेत्र"
+          },
+          {
+            "v": "No"
+          },
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Health issue / आरोग्य समस्या"
+          },
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम"
+          },
+          null,
+          {
+            "v": "Skill Sharing platform / स्किल शेअरिंग प्लॅटफॉर्म"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,25,20,42,5)",
+            "f": "3/25/2026 20:42:05"
+          },
+          {
+            "v": "shreerajsawant4545@gmail.com"
+          },
+          {
+            "v": "Shreeraj Sawant"
+          },
+          {
+            "v": "40-50"
+          },
+          {
+            "v": "Healthcare / आरोग्यसेवा"
+          },
+          null,
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Health issue / आरोग्य समस्या"
+          },
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम, Consulting / सल्लामसलत"
+          },
+          null,
+          {
+            "v": "Financial guidance /आर्थिक मार्गदर्शन"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,25,20,50,51)",
+            "f": "3/25/2026 20:50:52"
+          },
+          {
+            "v": "manisha.arote@gmail.com"
+          },
+          {
+            "v": "Manisha Prashant Arote"
+          },
+          {
+            "v": "40-50"
+          },
+          {
+            "v": "Private Sector / खाजगी क्षेत्र"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम, Mentoring young people/ तरुण लोकांना मार्गदर्शन करणे"
+          },
+          null,
+          {
+            "v": "Job opportunities / नोकरीच्या संधी, Skill Sharing platform / स्किल शेअरिंग प्लॅटफॉर्म, Financial guidance /आर्थिक मार्गदर्शन, Community Interaction / समुदाय संवाद"
+          },
+          {
+            "v": "Entertainment for their bliss"
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,25,22,29,10)",
+            "f": "3/25/2026 22:29:11"
+          },
+          {
+            "v": "mayursabale0123@gmail.com"
+          },
+          {
+            "v": "Rajesh Sabale "
+          },
+          {
+            "v": "40-50"
+          },
+          {
+            "v": "Defence / सैन्य"
+          },
+          {
+            "v": "NA"
+          },
+          {
+            "v": "Neutral / तटस्थ"
+          },
+          {
+            "v": "NA"
+          },
+          {
+            "v": "Financial management / आर्थिक व्यवस्थापन"
+          },
+          {
+            "v": "NA"
+          },
+          {
+            "v": "Maybe / कदाचित"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम, Consulting / सल्लामसलत"
+          },
+          {
+            "v": "NA"
+          },
+          {
+            "v": "Job opportunities / नोकरीच्या संधी"
+          },
+          {
+            "v": "NA"
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,25,22,39,3)",
+            "f": "3/25/2026 22:39:04"
+          },
+          {
+            "v": "prathmeshdhole4141@gmail.com"
+          },
+          {
+            "v": "Prathmesh Dhole"
+          },
+          {
+            "v": "40-50"
+          },
+          {
+            "v": "Defence / सैन्य"
+          },
+          null,
+          {
+            "v": "Relaxed and happy / निवांत आणि आनंदी"
+          },
+          null,
+          {
+            "v": "Technology usage difficulty / तंत्रज्ञान वापरण्यात अडचण"
+          },
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Consulting / सल्लामसलत, Volunteering / स्वयंसेवा"
+          },
+          null,
+          {
+            "v": "Job opportunities / नोकरीच्या संधी"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,26,11,32,26)",
+            "f": "3/26/2026 11:32:26"
+          },
+          {
+            "v": "janvhiingle@gmail.com"
+          },
+          {
+            "v": "Ingle suhas ganeshrao"
+          },
+          {
+            "v": "40-50"
+          },
+          {
+            "v": "Defence / सैन्य"
+          },
+          null,
+          {
+            "v": "Neutral / तटस्थ"
+          },
+          null,
+          {
+            "v": "Lack of purpose / work /  उद्देशाचा / कामाचा अभाव"
+          },
+          null,
+          {
+            "v": "Yes / होय"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम, Mentoring young people/ तरुण लोकांना मार्गदर्शन करणे, Volunteering / स्वयंसेवा"
+          },
+          null,
+          {
+            "v": "Job opportunities / नोकरीच्या संधी, Financial guidance /आर्थिक मार्गदर्शन, Community Interaction / समुदाय संवाद, Learning new skills / नवीन कौशल्ये शिकणे"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": "Date(2026,2,26,19,4,44)",
+            "f": "3/26/2026 19:04:45"
+          },
+          {
+            "v": "adsulvaishnavi.14@gmail.com"
+          },
+          {
+            "v": "Yuvraj adsul"
+          },
+          {
+            "v": "51-60"
+          },
+          {
+            "v": "Defence / सैन्य"
+          },
+          null,
+          {
+            "v": "Neutral / तटस्थ"
+          },
+          null,
+          {
+            "v": "Financial management / आर्थिक व्यवस्थापन"
+          },
+          null,
+          {
+            "v": "Maybe / कदाचित"
+          },
+          {
+            "v": "Part-time work / कमी वेळ काम"
+          },
+          null,
+          {
+            "v": "Financial guidance /आर्थिक मार्गदर्शन, Learning new skills / नवीन कौशल्ये शिकणे"
+          },
+          {
+            "v": null
+          }
+        ]
+      }
+    ],
+    "parsedNumHeaders": 1
+  }
+}
